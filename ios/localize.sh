@@ -9,7 +9,7 @@ if [ "$TARGET" != widget ]; then
   cp "$IOS/Settings.bundle/Root.plist" "$OUT/Settings.bundle/Root.plist"
 
   cat >"$OUT/App/ar.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "يمكنك إنشاء لوحة ألوان من صورة تلتقطها.";
 "ProCraft artwork" = "عمل فني بتنسيق ProCraft";
 "ProCraft plugin" = "إضافة ProCraft";
@@ -45,7 +45,7 @@ STRINGS
 
   mkdir -p "$OUT/App/bn.lproj" "$OUT/Settings.bundle/bn.lproj"
   cat >"$OUT/App/bn.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "আপনার তোলা ছবির রং দিয়ে প্যালেট তৈরি করা যায়।";
 "ProCraft artwork" = "ProCraft শিল্পকর্ম";
 "ProCraft plugin" = "ProCraft প্লাগইন";
@@ -81,7 +81,7 @@ STRINGS
 
   mkdir -p "$OUT/App/de.lproj" "$OUT/Settings.bundle/de.lproj"
   cat >"$OUT/App/de.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Mit der Kamera kannst du ein Foto aufnehmen und aus dessen Farben eine Palette erstellen.";
 "ProCraft artwork" = "ProCraft-Bild";
 "ProCraft plugin" = "ProCraft-Plugin";
@@ -117,7 +117,7 @@ STRINGS
 
   mkdir -p "$OUT/App/es.lproj" "$OUT/Settings.bundle/es.lproj"
   cat >"$OUT/App/es.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "La cámara permite tomar una foto y crear una paleta con sus colores.";
 "ProCraft artwork" = "Obra de ProCraft";
 "ProCraft plugin" = "Complemento de ProCraft";
@@ -153,7 +153,7 @@ STRINGS
 
   mkdir -p "$OUT/App/fil.lproj" "$OUT/Settings.bundle/fil.lproj"
   cat >"$OUT/App/fil.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Gamitin ang camera para kumuha ng litrato at gumawa ng paleta mula sa mga kulay nito.";
 "ProCraft artwork" = "Gawa sa ProCraft";
 "ProCraft plugin" = "Plugin ng ProCraft";
@@ -189,7 +189,7 @@ STRINGS
 
   mkdir -p "$OUT/App/fr.lproj" "$OUT/Settings.bundle/fr.lproj"
   cat >"$OUT/App/fr.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Créez une palette à partir des couleurs d'une photo prise avec l'appareil photo.";
 "ProCraft artwork" = "Création ProCraft";
 "ProCraft plugin" = "Extension ProCraft";
@@ -225,7 +225,7 @@ STRINGS
 
   mkdir -p "$OUT/App/hi.lproj" "$OUT/Settings.bundle/hi.lproj"
   cat >"$OUT/App/hi.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "कैमरे से फ़ोटो लें और उसके रंगों से पैलेट बनाएँ।";
 "ProCraft artwork" = "ProCraft कलाकृति";
 "ProCraft plugin" = "ProCraft प्लगइन";
@@ -261,7 +261,7 @@ STRINGS
 
   mkdir -p "$OUT/App/id.lproj" "$OUT/Settings.bundle/id.lproj"
   cat >"$OUT/App/id.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Gunakan kamera untuk mengambil foto dan membuat palet dari warnanya.";
 "ProCraft artwork" = "Karya ProCraft";
 "ProCraft plugin" = "Plugin ProCraft";
@@ -297,7 +297,7 @@ STRINGS
 
   mkdir -p "$OUT/App/it.lproj" "$OUT/Settings.bundle/it.lproj"
   cat >"$OUT/App/it.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Usa la fotocamera per creare una palette dai colori di una foto.";
 "ProCraft artwork" = "Opera ProCraft";
 "ProCraft plugin" = "Plugin ProCraft";
@@ -333,7 +333,7 @@ STRINGS
 
   mkdir -p "$OUT/App/ja.lproj" "$OUT/Settings.bundle/ja.lproj"
   cat >"$OUT/App/ja.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "カメラで撮影した写真の色からパレットを作成できます。";
 "ProCraft artwork" = "ProCraftの作品";
 "ProCraft plugin" = "ProCraftプラグイン";
@@ -369,7 +369,7 @@ STRINGS
 
   mkdir -p "$OUT/App/ko.lproj" "$OUT/Settings.bundle/ko.lproj"
   cat >"$OUT/App/ko.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "카메라로 촬영한 사진의 색으로 팔레트를 만들 수 있습니다.";
 "ProCraft artwork" = "ProCraft 작품";
 "ProCraft plugin" = "ProCraft 플러그인";
@@ -405,7 +405,7 @@ STRINGS
 
   mkdir -p "$OUT/App/mr.lproj" "$OUT/Settings.bundle/mr.lproj"
   cat >"$OUT/App/mr.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "कॅमेऱ्याने फोटो घेऊन त्यातील रंगांचे पॅलेट तयार करता येते.";
 "ProCraft artwork" = "ProCraft कलाकृती";
 "ProCraft plugin" = "ProCraft प्लगइन";
@@ -441,7 +441,7 @@ STRINGS
 
   mkdir -p "$OUT/App/ms.lproj" "$OUT/Settings.bundle/ms.lproj"
   cat >"$OUT/App/ms.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Gunakan kamera untuk mengambil foto dan membuat palet daripada warnanya.";
 "ProCraft artwork" = "Karya ProCraft";
 "ProCraft plugin" = "Pemalam ProCraft";
@@ -477,7 +477,7 @@ STRINGS
 
   mkdir -p "$OUT/App/pa-Guru.lproj" "$OUT/Settings.bundle/pa-Guru.lproj"
   cat >"$OUT/App/pa-Guru.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "ਕੈਮਰੇ ਨਾਲ ਫੋਟੋ ਖਿੱਚ ਕੇ ਉਸ ਦੇ ਰੰਗਾਂ ਦੀ ਪੈਲੇਟ ਬਣਾ ਸਕਦੇ ਹੋ।";
 "ProCraft artwork" = "ProCraft ਰਚਨਾ";
 "ProCraft plugin" = "ProCraft ਪਲੱਗਇਨ";
@@ -513,7 +513,7 @@ STRINGS
 
   mkdir -p "$OUT/App/pl.lproj" "$OUT/Settings.bundle/pl.lproj"
   cat >"$OUT/App/pl.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Za pomocą aparatu możesz zrobić zdjęcie i utworzyć paletę z jego kolorów.";
 "ProCraft artwork" = "Praca ProCraft";
 "ProCraft plugin" = "Wtyczka ProCraft";
@@ -549,7 +549,7 @@ STRINGS
 
   mkdir -p "$OUT/App/pt-BR.lproj" "$OUT/Settings.bundle/pt-BR.lproj"
   cat >"$OUT/App/pt-BR.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Você pode criar uma paleta com as cores de uma foto que tirar.";
 "ProCraft artwork" = "Arte do ProCraft";
 "ProCraft plugin" = "Plugin do ProCraft";
@@ -585,7 +585,7 @@ STRINGS
 
   mkdir -p "$OUT/App/ru.lproj" "$OUT/Settings.bundle/ru.lproj"
   cat >"$OUT/App/ru.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Камера нужна, чтобы сделать фото и создать палитру из его цветов.";
 "ProCraft artwork" = "Работа ProCraft";
 "ProCraft plugin" = "Плагин ProCraft";
@@ -621,7 +621,7 @@ STRINGS
 
   mkdir -p "$OUT/App/sw.lproj" "$OUT/Settings.bundle/sw.lproj"
   cat >"$OUT/App/sw.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Unaweza kuunda paleti kwa kutumia rangi za picha unayopiga.";
 "ProCraft artwork" = "Mchoro wa ProCraft";
 "ProCraft plugin" = "Programu jalizi ya ProCraft";
@@ -657,7 +657,7 @@ STRINGS
 
   mkdir -p "$OUT/App/ta.lproj" "$OUT/Settings.bundle/ta.lproj"
   cat >"$OUT/App/ta.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "நீங்கள் எடுக்கும் ஒளிப்படத்தின் நிறங்களிலிருந்து நிறத்தட்டை உருவாக்கலாம்.";
 "ProCraft artwork" = "ProCraft படைப்பு";
 "ProCraft plugin" = "ProCraft செருகுநிரல்";
@@ -693,7 +693,7 @@ STRINGS
 
   mkdir -p "$OUT/App/te.lproj" "$OUT/Settings.bundle/te.lproj"
   cat >"$OUT/App/te.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "మీరు తీసిన ఫోటో రంగులతో ప్యాలెట్ తయారు చేయవచ్చు.";
 "ProCraft artwork" = "ProCraft చిత్రం";
 "ProCraft plugin" = "ProCraft ప్లగిన్";
@@ -729,7 +729,7 @@ STRINGS
 
   mkdir -p "$OUT/App/th.lproj" "$OUT/Settings.bundle/th.lproj"
   cat >"$OUT/App/th.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "ใช้กล้องถ่ายรูปเพื่อสร้างจานสีจากสีในภาพ";
 "ProCraft artwork" = "ผลงาน ProCraft";
 "ProCraft plugin" = "ปลั๊กอิน ProCraft";
@@ -765,7 +765,7 @@ STRINGS
 
   mkdir -p "$OUT/App/tr.lproj" "$OUT/Settings.bundle/tr.lproj"
   cat >"$OUT/App/tr.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Çektiğiniz fotoğraftaki renklerden bir palet oluşturabilirsiniz.";
 "ProCraft artwork" = "ProCraft çalışması";
 "ProCraft plugin" = "ProCraft eklentisi";
@@ -801,7 +801,7 @@ STRINGS
 
   mkdir -p "$OUT/App/uk.lproj" "$OUT/Settings.bundle/uk.lproj"
   cat >"$OUT/App/uk.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Кольори зі зробленого фото можна використати для створення палітри.";
 "ProCraft artwork" = "Робота ProCraft";
 "ProCraft plugin" = "Плагін ProCraft";
@@ -837,7 +837,7 @@ STRINGS
 
   mkdir -p "$OUT/App/ur.lproj" "$OUT/Settings.bundle/ur.lproj"
   cat >"$OUT/App/ur.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "آپ اپنی لی ہوئی تصویر کے رنگوں سے پیلیٹ بنا سکتے ہیں۔";
 "ProCraft artwork" = "ProCraft کا فن پارہ";
 "ProCraft plugin" = "ProCraft کا پلگ اِن";
@@ -873,7 +873,7 @@ STRINGS
 
   mkdir -p "$OUT/App/vi.lproj" "$OUT/Settings.bundle/vi.lproj"
   cat >"$OUT/App/vi.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "Bạn có thể tạo bảng màu từ các màu trong ảnh vừa chụp.";
 "ProCraft artwork" = "Tác phẩm ProCraft";
 "ProCraft plugin" = "Tiện ích ProCraft";
@@ -909,7 +909,7 @@ STRINGS
 
   mkdir -p "$OUT/App/zh-Hans.lproj" "$OUT/Settings.bundle/zh-Hans.lproj"
   cat >"$OUT/App/zh-Hans.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "使用相机拍照，可以从照片中提取颜色并创建调色板。";
 "ProCraft artwork" = "ProCraft 作品";
 "ProCraft plugin" = "ProCraft 插件";
@@ -945,7 +945,7 @@ STRINGS
 
   mkdir -p "$OUT/App/zh-Hant.lproj" "$OUT/Settings.bundle/zh-Hant.lproj"
   cat >"$OUT/App/zh-Hant.lproj/InfoPlist.strings" <<'STRINGS'
-"CFBundleDisplayName" = "ProCraft";
+"CFBundleDisplayName" = "Фокси";
 "NSCameraUsageDescription" = "使用相機拍照，以照片中的顏色建立調色盤。";
 "ProCraft artwork" = "ProCraft 作品";
 "ProCraft plugin" = "ProCraft 外掛";
